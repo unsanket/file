@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    FILE *fptr;
+    int amount;
+
+    fptr = fopen("atm_log.txt", "a");
+
+    printf("Enter withdrawal amount: ");
+    scanf("%d", &amount);
+
+    fprintf(fptr, "Withdraw: %d\n", amount);
+
+    fclose(fptr);
+
+    printf("Transaction saved.\n");
+
+    return 0;
+}
